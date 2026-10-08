@@ -10,11 +10,7 @@
 
 Woodsmith is a self-hosted Next.js application for the Beaman Woodworks company website. It combines a public portfolio, shop, process writing, buyer account flow, contact-first custom work intake, project tracking, media library management, and a private Woodshop dashboard in one deployment.
 
-Production runs Goal-F source `0fac8c242b6b87e07f7b60d4c460ee244a48c66a` schema 19. See [Goal-F release evidence](docs/goal-f-release-evidence-20260922.md); [Goal-F final requirements reconciliation](docs/final-requirements-reconciliation-20260912.md); [Detailed gate evidence](docs/goal-f-final-local-gates.md).
-
-## Post-v19 launch release
-
-The deployed application uses Next.js 16.3.4, a shared scroll-progress rail, an image-led home page, a compact `/contact` form, and the separate guided `/commissions` planner. Schema v14 updates exact legacy public copy and records each before/after change; customized content is preserved. The data-only v2 refinement also removes two exact legacy piece-detail arrays, using the existing history table and a one-time marker without changing the schema. About now uses compact responsive profiles; public forms and reading content have bounded measures, and uploaded photos share avatar geometry with generated initials. Default public copy is location-neutral. Default developer promotion is removed from the commercial pages without deleting the account or technical credits. See [the launch audit](docs/post-v19-launch-audit-20260902.md) for validation and remaining release gates. The launch audit is historical; current release proof is recorded in Goal-F release evidence.
+The deployed application uses Next.js 16.3.4, a shared scroll-progress rail, an image-led home page, a compact `/contact` form, and the separate guided `/commissions` planner. Schema v14 updates exact legacy public copy and records each before/after change; customized content is preserved. The data-only v2 refinement also removes two exact legacy piece-detail arrays, using the existing history table and a one-time marker without changing the schema. About now uses compact responsive profiles; public forms and reading content have bounded measures, and uploaded photos share avatar geometry with generated initials. Default public copy is location-neutral. Default developer promotion is removed from the commercial pages without deleting the account or technical credits.
 
 ## 📃 Description
 
