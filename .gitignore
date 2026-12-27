@@ -67,3 +67,6 @@ visual-audits/
 visual-audit-lab/
 .visual-audit-lab.env
 secrets/
+
+# Keep this private business document outside public Git.
+/Beaman_Woodworks_Itemized_Invoice_From_March_22_to_26_2026_Prepared_04012026.pdf
